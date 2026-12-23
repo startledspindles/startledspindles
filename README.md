@@ -1,4 +1,4 @@
- <p align="center">![Profile Views](https://komarev.com/ghpvc/…E2%80%8Eviews)</p>
+♡<p align="center">![Profile Views](https://komarev.com/ghpvc/?username=startledspindles&color=A345D9&label=‎views)</p>
 
 <!--
 **startledspindles/startledspindles** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
