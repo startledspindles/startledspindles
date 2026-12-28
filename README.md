@@ -29,8 +29,9 @@ c+h always welcom! much more approachable in whisps also!!!! :DD
 <div align="center">
 <img src="https://file.garden/azH9t-zv1nxK8DJX/image_2026-12-28_012120885.png"> 
 
-tank u to valorant and six seven for help wit coding!!! :D
+tank u to valorant and six seven for help wit coding!!! :D and seven again for the dividers! tysm they so cool!!
 
+<img src="https://file.garden/azH9t-zv1nxK8DJX/image_2026-12-28_022006341.png"> 
 
 </div>
 <!--
