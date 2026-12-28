@@ -5,6 +5,7 @@
 </div>
 <div align="center">
 <img src="https://file.garden/azH9t-zv1nxK8DJX/image_2026-12-28_012120885.png"> 
+  tank u to six seven and valorant for help wit coding!!!
 
 </div>
 <!--
