@@ -1,3 +1,10 @@
+<div align="center">
+
+<img src="https://file.garden/azH9t-zv1nxK8DJX/image_2026-12-28_021942508.png"> 
+
+</div>
+
+
 ♡<p align="center">![Profile Views](https://komarev.com/ghpvc/?username=startledspindles&color=A345D9&label=‎views)</p>
 <div align="center">
 
@@ -16,6 +23,7 @@ c+h always welcom! much more approachable in whisps also!!!! :DD
 
 
 <img src="https://file.garden/azH9t-zv1nxK8DJX/image_2026-12-28_011224992.png"> 
+
 
 </div>
 <div align="center">
