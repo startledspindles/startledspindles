@@ -4,7 +4,7 @@
 
 </div>
 <div align="center">
-<img src="https://file.garden/azH9t-zv1nxK8DJX/75f88a74667f85b9008ca3a8e0a2112d.png"> 
+<img src="[https://file.garden/azH9t-zv1nxK8DJX/75f88a74667f85b9008ca3a8e0a2112d.png](https://file.garden/azH9t-zv1nxK8DJX/image_2026-12-28_012120885.png)"> 
 
 </div>
 <!--
