@@ -1,5 +1,5 @@
 ♡<p align="center">![Profile Views](https://komarev.com/ghpvc/?username=startledspindles&color=A345D9&label=‎views)</p>
-*<div align="center">
+<div align="center">
 <img src="https://file.garden/azH9t-zv1nxK8DJX/image_2026-12-28_011224992.png"> 
 
 </div>
