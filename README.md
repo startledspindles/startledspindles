@@ -3,7 +3,10 @@
 <img src="https://file.garden/azH9t-zv1nxK8DJX/image_2026-12-28_011224992.png"> 
 
 </div>
+<div align="center">
+<img src="https://file.garden/azH9t-zv1nxK8DJX/75f88a74667f85b9008ca3a8e0a2112d.png"> 
 
+</div>
 <!--
 **startledspindles/startledspindles** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
