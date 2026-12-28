@@ -7,7 +7,12 @@ im at least a little scared of everyone that isnt a green name, irrational phobi
 
 if i have "___" int in my name and im not inting with u even though u're in that int, i'm probably afk, busy or simply afraid to sit with u! give me a bit, i'll eventually cave. 
 
-im pretty quiet. im super shy and might just nod along. much more vocal around friends. will randomly c+h green names. i also like to be smushed up against you when cuddling!!
+im pretty quiet. i might just nod along! dont take it personally :D. much more vocal around friends, im super noisy!! will randomly c+h green names. i also like to be smushed up against you when cuddling!!
+
+
+wlw ships that aren't darkships always int
+
+c+h always welcom! much more approachable in whisps also!!!! :DD
 
 
 <img src="https://file.garden/azH9t-zv1nxK8DJX/image_2026-12-28_011224992.png"> 
