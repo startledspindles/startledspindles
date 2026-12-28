@@ -22,6 +22,7 @@ wlw ships that aren't darkships always int
 
 c+h always welcom! much more approachable in whisps also!!!! :DD
 
+tank u to valorant and six seven for help wit coding!!! :D and seven again for the dividers! tysm they so cool!!
 
 <img src="https://file.garden/azH9t-zv1nxK8DJX/image_2026-12-28_011224992.png"> 
 
@@ -30,22 +31,7 @@ c+h always welcom! much more approachable in whisps also!!!! :DD
 <div align="center">
 <img src="https://file.garden/azH9t-zv1nxK8DJX/image_2026-12-28_012120885.png"> 
 
-tank u to valorant and six seven for help wit coding!!! :D and seven again for the dividers! tysm they so cool!!
 
 <img src="https://file.garden/azH9t-zv1nxK8DJX/image_2026-12-28_022006341.png"> 
 
 </div>
-<!--
-**startledspindles/startledspindles** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
