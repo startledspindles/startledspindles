@@ -31,6 +31,8 @@ tank u to valorant and six seven for help wit coding!!! :D and seven again for t
 <div align="center">
 <img src="https://file.garden/azH9t-zv1nxK8DJX/image_2026-12-28_012120885.png"> 
 
+<img src="https://file.garden/azH9t-zv1nxK8DJX/image_2026-12-28_024102787.png"> 
+
 
 <img src="https://file.garden/azH9t-zv1nxK8DJX/image_2026-12-28_022006341.png"> 
 
