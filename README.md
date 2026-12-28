@@ -5,7 +5,7 @@
 </div>
 
 
-♡<p align="center">![Profile Views](https://komarev.com/ghpvc/?username=startledspindles&color=A345D9&label=‎views)</p>
+ᶻ 𝗓 𐰁<p align="center">![Profile Views](https://komarev.com/ghpvc/?username=startledspindles&color=A345D9&label=‎views)</p>
 <div align="center">
 
 hi!! im tuna, but i LOVE being called cassandra, cass or cassie. i lov my gf and my friends and i love making new ones!!! my pronouns r they/it/xe/ae. ur free to use masc, femme, or neu terminology for me! i also go by any androgynous pronouns so you can assign me neos and xenos at ur own discretion ^-^
