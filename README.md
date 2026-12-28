@@ -5,7 +5,7 @@
 
 
 
-ᶻ 𝗓 𐰁<p align="center">![Profile Views](https://komarev.com/ghpvc/?username=startledspindles&color=374D62&label=‎bats)</p>
+ᶻ 𝗓 𐰁<p align="center">![Profile Views](https://komarev.com/ghpvc/?username=startledspindles&color=B7A393&label=‎bats)</p>
 </div>
 <div align="center">
 
