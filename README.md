@@ -20,6 +20,8 @@ im pretty quiet. i might just nod along! dont take it personally :D. much more v
 
 wlw ships that aren't darkships always int
 
+also, dni if you're a misogynist or just hate on ANY female character for getting in the way of ur favourite ships, esp if they r mlm. i love my fair share of mlm ships, i do, but it's such a prevalent trope in media and an issue in fanon. god fucking forbid women exist in media, dude 😭. check ur misogyny. do u hate on a female character JUST because she gets in the way of a ship? do u only find her tolerable in the presence of men?
+
 c+h always welcom! much more approachable in whisps also!!!! :DD
 
 tank u to valorant and six seven for help wit coding!!! :D and seven again for the dividers! tysm they so cool!!
