@@ -19,7 +19,7 @@ im pretty quiet. i might just nod along! dont take it personally :D. much more v
 
 darkshippers dni, block me.
 
-might clam up or stop talking altogether due to phobia.
+might clam up or stop talking altogether due to phobia. i use tonetags. because i can't understand normal social rules.
 
 recovering darkshippers or ppl who used to be darkshippers as a coping mechanism but got a healthier one r free to int <3 ur doing great :D
 
