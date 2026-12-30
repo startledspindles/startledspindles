@@ -21,6 +21,7 @@ darkshippers NEVER interact. i will never recover from the shit that i experienc
 
 recovering darkshippers or ppl who used to be darkshippers as a coping mechanism but got a healthier one r free to int <3 ur doing great :D
 
+guys heyguys. can we please make our rentries and straw pages readable for disabled ppl ☹️ i wanna read ur lovely rentries but the similarly coloured texts and fonts and flashing backgrounds make it super hard 2 read also lmk if any of my sites r hard for you to read!! i will make it as accessible as i can :D
 
 wlw ships that aren't darkships always int
 
