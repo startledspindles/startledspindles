@@ -16,12 +16,13 @@ im at least a little scared of everyone that isnt a green name, irrational phobi
 if i have "___" int in my name and im not inting with u even though u're in that int, i'm probably afk, busy or simply afraid to sit with u! give me a bit, i'll eventually cave. 
 
 im pretty quiet. i might just nod along! dont take it personally :D. much more vocal around friends, im super noisy!! will randomly c+h green names. i also like to be smushed up against you when cuddling!!
-
-darkshippers NEVER interact. i will never recover from the shit that i experienced and the bullshit you guys endorse just fetishizes and romanticizes it. do not ever fucking interact. i wont go out of my way to harass anyone. just block me and move on and i'll do the same, tyvm. block me block me block me please please please
+darkshippers dni, block me.
 
 recovering darkshippers or ppl who used to be darkshippers as a coping mechanism but got a healthier one r free to int <3 ur doing great :D
 
 guys heyguys. can we please make our rentries and straw pages readable for disabled ppl ☹️ i wanna read ur lovely rentries but the similarly coloured texts and fonts and flashing backgrounds make it super hard 2 read also lmk if any of my sites r hard for you to read!! i will make it as accessible as i can :D ICANT FUCKING READ UR ATAS EITHERHELP ME IM IN THE TRENCHES.
+
+if we're just getting 2 know eachother, im probably still a bit afraid. try reaching out first if we havent talked in a bit ^-^ im probably in a rut over whether to msg or nawt
 
 wlw ships that aren't darkships always int
 
