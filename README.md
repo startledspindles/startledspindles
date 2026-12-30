@@ -17,10 +17,11 @@ if i have "___" int in my name and im not inting with u even though u're in that
 
 im pretty quiet. i might just nod along! dont take it personally :D. much more vocal around friends, im super noisy!! will randomly c+h green names. i also like to be smushed up against you when cuddling!!
 
+darkshippers NEVER interact. EVER. for FUCK'S SAKE, AVOID ME. do not sit with me, do not talk to me, do NOT whisper me and NEVER hide ur darkshipping from me if we're already friends. i will block you if i find out. i have experienced horrific trauma and interacting with that content in ANY capacity can be super harmful for my mental health and recovery. so NEVER fucking interact with me. recovering darkshippers or ppl who used to be darkshippers as a coping mechanism but got a healthier one r free to int <3 ur doing great :D
+
 
 wlw ships that aren't darkships always int
 
-also, dni if you're a misogynist or just hate on ANY female character for getting in the way of ur favourite ships, esp if they r mlm. i love my fair share of mlm ships, i do, but it's such a prevalent trope in media and an issue in fanon. god fucking forbid women exist in media, dude 😭. check ur misogyny bruh. 
 
 c+h always welcom! much more approachable in whisps also!!!! :DD
 
