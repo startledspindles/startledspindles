@@ -9,8 +9,7 @@
 </div>
 <div align="center">
 
-  cassandra wayne coping-link, familial batfam tether or something. not much of a yume or wtvr. these r hopefully temporary and r being actively used as coping mechanisms. 
-
+cassandra wayne coping-link, batfam comf or wtvr ^-^ both r being used as coping mechanisms! idont literally think im cass or anything. it's just something to help my neurodivergent brain through grief :D
 
 going through extreme grief. might be less jovial, more prone to being upset iguess. just try 2 be lighter on me. the death of 2 close relatives is not easy 4 me. nov 14th 2026 and nov 28th 2026. rest in peace. 
 
