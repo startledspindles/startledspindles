@@ -15,7 +15,7 @@ im at least a little scared of everyone that isnt a green name, irrational phobi
 
 if i have "___" int in my name and im not inting with u even though u're in that int, i'm probably afk, busy or simply afraid to sit with u! give me a bit, i'll eventually cave. 
 
-im pretty quiet. i might just nod along! dont take it personally :D. much more vocal around friends, im super noisy!! will randomly c+h green names. i also like to be smushed up against you when cuddling!! i feel deeply and dont take lightly to having my trust invalidated. i like to work on my relationships before i just block someone. 
+im pretty quiet. i might just nod along! dont take it personally :D. much more vocal around friends, im super noisy!! will randomly c+h green names. i also like to be smushed up against you when cuddling!! i feel deeply and dont take lightly to having my trust invalidated. rejection sensitivity, no need to accommodate me, just want you informed ^-^
 
 darkshippers dni, block me.
 
