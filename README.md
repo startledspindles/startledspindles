@@ -10,7 +10,7 @@
 <div align="center">
 
 
-going through extreme grief. might be less jovial, more prone to being upset iguess. just try 2 be lighter on me. the death of 2 close relatives is not easy 4 me. 
+going through extreme grief. might be less jovial, more prone to being upset iguess. just try 2 be lighter on me. the death of 2 close relatives is not easy 4 me. nov 14th 2026 and nov 28th 2026. rest in peace. 
 
 
 hi!! im tuna, but i LOVE being called cassandra, cass or cassie. i lov my gf and my friends and i love making new ones!!! my pronouns r they/it/xe/ae. ur free to use masc, femme, or neu terminology for me! i also go by any androgynous pronouns so you can assign me neos and xenos at ur own discretion ^-^
