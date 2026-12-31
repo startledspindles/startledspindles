@@ -17,6 +17,8 @@ if i have "___" int in my name and im not inting with u even though u're in that
 
 im pretty quiet. i might just nod along! dont take it personally :D. much more vocal around friends, im super noisy!! will randomly c+h green names. i also like to be smushed up against you when cuddling!! i feel deeply and dont take lightly to having my trust invalidated. rejection sensitivity, no need to accommodate me, just want you informed ^-^
 
+i struggle between telling online and offline friendships apart due to neurodivergency. i tend to take online friendships at the pace i would a real one.
+
 darkshippers dni, block me.
 
 might clam up or stop talking altogether due to phobia. i use tonetags because i cant understand normal social rules nor expectations. if it bugs u enough that you have to mock me for it, just hide me iguess??
