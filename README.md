@@ -9,6 +9,8 @@
 </div>
 <div align="center">
 
+  cassandra wayne coping-link, familial batfam tether or something. not much of a yume or wtvr. these r hopefully temporary and r being actively used as coping mechanisms. 
+
 
 going through extreme grief. might be less jovial, more prone to being upset iguess. just try 2 be lighter on me. the death of 2 close relatives is not easy 4 me. nov 14th 2026 and nov 28th 2026. rest in peace. 
 
