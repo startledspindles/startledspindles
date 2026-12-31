@@ -9,6 +9,10 @@
 </div>
 <div align="center">
 
+
+going through extreme grief. might be less jovial, more prone to being upset iguess. just try 2 be lighter on me. the death of 2 close relatives is not easy 4 me. 
+
+
 hi!! im tuna, but i LOVE being called cassandra, cass or cassie. i lov my gf and my friends and i love making new ones!!! my pronouns r they/it/xe/ae. ur free to use masc, femme, or neu terminology for me! i also go by any androgynous pronouns so you can assign me neos and xenos at ur own discretion ^-^
 
 im at least a little scared of everyone that isnt a green name, irrational phobia of socializing!! im a super duper sweetie pie i prommy. i just have a phobia :D
@@ -40,14 +44,11 @@ tank u to valorant and six seven for help wit coding!!! :D and seven again for t
 
 <img src="https://file.garden/azH9t-zv1nxK8DJX/image_2026-12-28_024102787.png"> 
 
+<img src="https://file.garden/azH9t-zv1nxK8DJX/image_2026-12-30_224901167.png">
+
 
 <img src="https://file.garden/azH9t-zv1nxK8DJX/image_2026-12-28_022006341.png"> 
 
-
-<img src="https://file.garden/azH9t-zv1nxK8DJX/image_2026-12-30_224901167.png"> 
-
-
-<img src="https://file.garden/azH9t-zv1nxK8DJX/image_2026-12-30_224901167.png">
 
 
 
