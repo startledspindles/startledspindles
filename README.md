@@ -9,9 +9,9 @@
 </div>
 <div align="center">
 
-cassandra wayne coping-link, batfam comf or wtvr ^-^ both r being used as coping mechanisms! idont literally think im cass or anything. it's just something to help my neurodivergent brain through grief :D
+cassandra wayne coping-link, batfam comf or wtvr ^-^ both r being used as coping mechanisms! idont literally think im cass or anything. it's just something to help my neurodivergent brain through what im goingthrough
 
-going through extreme grief. might be less jovial, more prone to being upset iguess. just try 2 be lighter on me. the death of 2 close relatives is not easy 4 me. nov 14th 2026 and nov 28th 2026. rest in peace. 
+im going through something very hard right now. please approach me with more kindness and patience than you would typically, im going to be more quiet and a bit less uppity due to personal reasons. 
 
 
 hi!! im tuna, but i LOVE being called cassandra, cass or cassie. i lov my gf and my friends and i love making new ones!!! my pronouns r they/it/xe/ae. ur free to use masc, femme, or neu terminology for me! i also go by any androgynous pronouns so you can assign me neos and xenos at ur own discretion ^-^
@@ -20,13 +20,13 @@ im at least a little scared of everyone that isnt a green name, irrational phobi
 
 if i have "___" int in my name and im not inting with u even though u're in that int, i'm probably afk, busy or simply afraid to sit with u! give me a bit, i'll eventually cave. 
 
-im pretty quiet. i might just nod along! dont take it personally :D. much more vocal around friends, im super noisy!! will randomly c+h green names. i also like to be smushed up against you when cuddling!! i feel deeply and dont take lightly to having my trust invalidated. rejection sensitivity, no need to accommodate me, just want you informed ^-^
+im pretty quiet. i might just nod along! dont take it personally :D. much more vocal around friends, im super noisy!! will randomly c+h green names. i also like to be smushed up against you when cuddling!! 
 
 i struggle between telling online and offline friendships apart due to neurodivergency. i tend to take online friendships at the pace i would a real one.
 
-darkshippers dni, block me.
+darkshippers and proshippers and people who are FRIENDS with pro/darkshippers dni, block me. ihavelikeagoodchunkofthecomicareamutedbye
 
-might clam up or stop talking altogether due to phobia. i use tonetags because i cant understand normal social rules nor expectations. if it bugs u enough that you have to mock me for it, just hide me iguess??
+might clam up or stop talking altogether due to phobia. i use tonetags because i cant understand normal social rules nor expectations
 
 wlw ships that aren't darkships always int
 
